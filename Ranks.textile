@@ -1,0 +1,31 @@
+<h1>permissions:scoreboards/ranks.mcfunction</h1>
+This section of code will explain how to set up ranks into Permissions & Essentials Datapack do following below:
+
+<h2>Setup Rank Weight:</h2>
+scoreboard players set <b>Rank</b> ranks <b>int</b>
+
+<h4>Setup Rank Name:</h4>
+team add Owner
+
+<h4>Setup Rank Display:</h4>
+team modify Owner displayName "Owner"
+
+<h4>Setup Rank Color:</h4>
+team modify Owner color gray
+
+<h3>Setup Rank Prefix:</h3>
+team modify Owner prefix [{"text": "[", "color": "white"}, {"text": "Owner", "color": "red"}, {"text": "] ", "color": "white"}]
+
+<h1>permissions:constants.mcfunction</h1>
+
+<h4>Defining Rank Weight:</h4>
+execute as @a at @s[team=Owner] run scoreboard players set @s ranks 8
+
+<h4>Setup Role Weight:</h4>
+execute as @a run team join Owner @s[scores={ranks=8}]
+
+<h1>permissions:ranks/permissions.mcfunctions</h1>
+This section of code will explain how to enable Commands for rank prefixes:
+
+<h4>Setting up rank permissions:</h4>
+execute if score @s ranks >= Guest ranks run scoreboard players enable @s rules
