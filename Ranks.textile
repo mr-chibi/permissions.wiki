@@ -21,7 +21,7 @@ team modify Owner prefix [{"text": "[", "color": "white"}, {"text": "Owner", "co
 <h4>Defining Rank Weight:</h4>
 execute as @a at @s[team=Owner] run scoreboard players set @s ranks 8
 
-<h4>Setup Role Weight:</h4>
+<h4>Force update Role:</h4>
 execute as @a run team join Owner @s[scores={ranks=8}]
 
 <h1>permissions:ranks/permissions.mcfunctions</h1>
