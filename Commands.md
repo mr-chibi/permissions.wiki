@@ -1,19 +1,19 @@
 ## Developer & Owner Commands:
-* /trigger setspawn
-* /trigger delspawn
+* /trigger setspawn - Summons a invisible armorstand to allow players to teleport to spawn.
+* /trigger delspawn - Deletes armorstand from the world.
 
 ## Moderator Commands:
-* /trigger create_shop
-* /trigger shop_profession
-* /trigger warps
-* /trigger create_warp
-* /trigger delete_warp
-* /trigger day
-* /trigger afternoon
-* /trigger night
-* /trigger clear
-* /trigger spectator
-* /trigger god
+* /trigger create_shop - Summons a villager and chest GUI 1 block under villager floor.
+* /trigger shop_profession - Changes Villager Profession Style.
+* /trigger warps - Displays a list of warps.
+* /trigger create_warp - Summons a invisible armorstand to allow players to random teleport to.
+* /trigger delete_warp - Deletes warp armorstand in 3 block radius.
+* /trigger day - Sets time to day.
+* /trigger afternoon - Sets time to afternoon.
+* /trigger night - Sets time to night.
+* /trigger clear - Clears weather of rain / lightning.
+* /trigger spectator - Changes gamemode into Spectator mode.
+* /trigger god - Grants player resistance X. Once triggered again to disable.
 
 ## Supporter, Jr_Builder, & Builder Commands:
 * /trigger creative
