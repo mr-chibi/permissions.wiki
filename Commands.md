@@ -20,7 +20,7 @@
 * **/trigger survival** - Changes gamemode into survival.
 
 ## Guest, Member & Trusted Commands:
-* **/triger bank** - Summons a NPC with Bank GUI when right clicked!
+* **/trigger bank** - Summons a NPC with Bank GUI when right clicked!
 * **/trigger bal** - Displays balance of how much player has.
 * **/trigger rules** - Displays Server rules.
 * **/trigger spawn** - Teleports player to spawn.
