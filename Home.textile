@@ -6,6 +6,7 @@
   <li>Commands</li>
   <li>Ranks</li>
   <li>Limited Creative</li>
+  <li>Homes</li>
   <li>Warps</li>
 </ul>
 
