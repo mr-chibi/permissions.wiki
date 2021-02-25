@@ -19,19 +19,27 @@
 * **/trigger creative** - Changes gamemode into Creative mode. (Supporters and Jr_Builders have limited creative.)
 * **/trigger survival** - Changes gamemode into survival.
 
-## Guest, Member & Trusted Commands:
-* **/trigger bank** - Summons a NPC with Bank GUI when right clicked!
-* **/trigger bal** - Displays balance of how much player has.
-* **/trigger rules** - Displays Server rules.
-* **/trigger spawn** - Teleports player to spawn.
+## Trusted Commands:
 * **/trigger random_warp** - Randomly teleports player to random warp.
+
+## Member:
+* **/trigger homes** - Displays list of homes.
 * **/trigger sethome_1** - Sets players first, home.
 * **/trigger sethome_2** - Sets players second, home.
 * **/trigger sethome_3** - Sets players third, home.
-* **/trigger homes** - Displays list of homes.
 * **/trigger home_1** - Teleports player to their first, home.
 * **/trigger home_2** - Teleports player to their second, home.
 * **/trigger home_3** - Teleports player to their third, home.
 * **/trigger delhome_1** - Deletes players first, home.
 * **/trigger delhome_2** - Deletes players second, home.
 * **/trigger delhome_3** - Deletes players third, home.
+
+## Guest:
+* **/trigger bank** - Summons a NPC with Bank GUI when right clicked!
+* **/trigger bal** - Displays balance of how much player has.
+* **/trigger rules** - Displays Server rules.
+* **/trigger spawn** - Teleports player to spawn.
+* **/trigger gravestone** - Teleports player to gravestone where player died.
+* **/trigger tparequest** - requests all users a teleportation in chat.
+* **/trigger tpaccept** - teleports requested player to player.
+* **/trigger tpacancel** - cancels teleportation command.
