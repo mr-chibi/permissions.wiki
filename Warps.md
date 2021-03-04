@@ -1,6 +1,17 @@
-Creating random warps is essential short and simple. Moderator or higher can create warps for the player to warp to randomly at a time.
-## The following below is a example:
+# Creating a warp
+/trigger create_warp - Creates a global warp for moderators and up.
 
-1. First, do "**/trigger create_warp**"
-2. Next, test the command by doing "**/trigger random_warp**"
-3. Finally, if everything works out and you wanna remove it do the following: "**/trigger delete_warp**"
+## Warps List
+* **Warp Name**: Example
+* **Warp Coords**: X Y Z
+* **Warp Command**: /trigger warp set **id**
+
+## Teleporting to a Warp
+When wanting to teleport to a warp use: **/trigger warps command **
+It will display a list of warps and a command named, "**/trigger warp set <id>**"
+
+Example of teleporting to a warp follow is below:
+**/trigger warp set 1**
+
+### Removing A Warp
+/trigger delete_warp - Stand next to warp and do command to delete it.
