@@ -6,6 +6,7 @@
 * **/trigger create_shop** - Summons a villager and chest GUI 1 block under villager floor.
 * **/trigger shop_profession** - Changes Villager Profession Style.
 * **/trigger warps** - Displays a list of warps.
+* **/trigger warp** - Teleports player to a warp example: **/trigger warp set 1**
 * **/trigger create_warp** - Summons a invisible armorstand to allow players to random teleport to.
 * **/trigger delete_warp** - Deletes warp armorstand in 3 block radius.
 * **/trigger day** - Sets time to day.
@@ -21,6 +22,7 @@
 
 ## Trusted Commands:
 * **/trigger random_warp** - Randomly teleports player to random warp.
+* **/trigger showitem** - Shows Item in chat.
 
 ## Member:
 * **/trigger homes** - Displays list of homes.
