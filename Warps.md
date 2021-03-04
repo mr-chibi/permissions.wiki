@@ -7,7 +7,7 @@
 * **Warp Command**: /trigger warp set **id**
 
 ## Teleporting to a Warp
-When wanting to teleport to a warp use: **/trigger warps command**
+When wanting to teleport to a warp use: **/trigger warps command** <br />
 It will display a list of warps and a command named, **/trigger warp set id**
 
 Example of teleporting to a warp follow is below:
