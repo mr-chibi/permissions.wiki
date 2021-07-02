@@ -9,6 +9,8 @@
 * **/trigger warp** - Teleports player to a warp example: **/trigger warp set 1**
 * **/trigger create_warp** - Summons a invisible armorstand to allow players to random teleport to.
 * **/trigger delete_warp** - Deletes warp armorstand in 3 block radius.
+* **/trigger create_portal** - Creates a end gateway portal w/ custom nbt data.
+* **/trigger edit_portal** - Make sure you have a warp created to edit the portals! Face the each portal and do the following: **/trigger edit_portal set id**
 * **/trigger day** - Sets time to day.
 * **/trigger afternoon** - Sets time to afternoon.
 * **/trigger night** - Sets time to night.
