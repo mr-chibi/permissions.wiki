@@ -1,3 +1,7 @@
+## Installation permissions setup:
+Type in the following command below to use default setup permissions or edit your own!
+/function permissions:scoreboards/default_permissions
+
 ## Owner Commands:
 * **/trigger setspawn** - Summons a invisible armorstand to allow players to teleport to spawn.
 
