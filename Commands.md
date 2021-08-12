@@ -8,6 +8,17 @@
 ## Admin, Permissions:
 * **/trigger perms** - List of Player Permissions:
 
+### Defined Ranks Below:
+* [​1] = Guest
+* [​2] = Member
+* [​3] = Trusted
+* [​4] = Supporter
+* [​5] = Builder
+* [​6] = Moderator
+* [​7] = Admin
+* [​8] = Developer
+* [​9] = Owner
+
 ## Admin, Shop Commands:
 * **/trigger create_shop** - Summons a villager and chest GUI 1 block under villager floor.
 * **/trigger shop_profession** - Changes Villager Profession Style.
