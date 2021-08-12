@@ -1,32 +1,45 @@
-## Developer & Owner Commands:
+## Owner Commands:
 * **/trigger setspawn** - Summons a invisible armorstand to allow players to teleport to spawn.
-* **/trigger delspawn** - Deletes armorstand from the world.
 
-## Moderator Commands:
+## Admin, Permissions:
+* **/trigger perms** - List of Player Permissions:
+
+## Admin, Shop Commands:
 * **/trigger create_shop** - Summons a villager and chest GUI 1 block under villager floor.
 * **/trigger shop_profession** - Changes Villager Profession Style.
+
+## Admin, Warp Commands:
 * **/trigger warps** - Displays a list of warps.
 * **/trigger warp** - Teleports player to a warp example: **/trigger warp set 1**
 * **/trigger create_warp** - Summons a invisible armorstand to allow players to random teleport to.
 * **/trigger delete_warp** - Deletes warp armorstand in 3 block radius.
 * **/trigger create_portal** - Creates a end gateway portal w/ custom nbt data.
 * **/trigger edit_portal** - Make sure you have a warp created to edit the portals! Face the each portal and do the following: **/trigger edit_portal set id**
+
+## Admin, Weather Commands:
 * **/trigger day** - Sets time to day.
 * **/trigger afternoon** - Sets time to afternoon.
 * **/trigger night** - Sets time to night.
 * **/trigger clear** - Clears weather of rain / lightning.
+
+## Moderator, Commands:
+* **/trigger gui_create** - Summons a chest GUI w/ functions for player, to interact with.
 * **/trigger spectator** - Changes gamemode into Spectator mode.
 * **/trigger god** - Grants player resistance X. Once triggered again to disable.
 
-## Supporter, Jr_Builder, & Builder Commands:
+## Supporter, Commands:
+* **/trigger gravestone** - Teleports player to gravestone where player died.
 * **/trigger creative** - Changes gamemode into Creative mode. (Supporters and Jr_Builders have limited creative.)
 * **/trigger survival** - Changes gamemode into survival.
 
 ## Trusted Commands:
-* **/trigger random_warp** - Randomly teleports player to random warp.
 * **/trigger showitem** - Shows Item in chat.
 
-## Member:
+## Member, Commands:
+* **/trigger tparequest** - requests all users a teleportation in chat.
+* **/trigger tpaccept** - teleports requested player to player.
+
+## Member, Home Commands:
 * **/trigger homes** - Displays list of homes.
 * **/trigger sethome_1** - Sets players first, home.
 * **/trigger sethome_2** - Sets players second, home.
@@ -38,12 +51,8 @@
 * **/trigger delhome_2** - Deletes players second, home.
 * **/trigger delhome_3** - Deletes players third, home.
 
-## Guest:
+## Guest, Commands:
 * **/trigger bank** - Summons a NPC with Bank GUI when right clicked!
 * **/trigger bal** - Displays balance of how much player has.
 * **/trigger rules** - Displays Server rules.
 * **/trigger spawn** - Teleports player to spawn.
-* **/trigger gravestone** - Teleports player to gravestone where player died.
-* **/trigger tparequest** - requests all users a teleportation in chat.
-* **/trigger tpaccept** - teleports requested player to player.
-* **/trigger tpacancel** - cancels teleportation command.
