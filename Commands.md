@@ -6,6 +6,7 @@
 * **/trigger setspawn** - Summons a invisible armorstand to allow players to teleport to spawn.
 
 ## Admin, Permissions:
+* **/trigger edit_rules set 1-10** - Hold a renamed item in your hand to update the rules. With according Number.
 * **/trigger perms** - List of Player Permissions:
 
 ### Defined Ranks Below:
