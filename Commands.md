@@ -1,6 +1,10 @@
 ## Installation permissions setup:
 * Type in the following command below to use default setup permissions or edit your own!
-* **/function permissions:scoreboards/default_permissions**
+* **/team join owner @s**
+* **/trigger perms**
+* **Any Admin, Developer, Owner can trigger this command.**
+
+Hover your mouse over Number they'll say rank and click the number an it will automatically update the permissions.
 
 ## Owner Commands:
 * **/trigger setspawn** - Summons a invisible armorstand to allow players to teleport to spawn.
