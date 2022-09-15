@@ -1,6 +1,8 @@
 ## Installation permissions setup:
 * Type in the following command below to use default setup permissions or edit your own!
 * **/team join owner @s**
+
+## Server Operator (OP) Commands:
 * **/trigger perms**
 * **Any Admin, Developer, Owner can trigger this command.**
 
