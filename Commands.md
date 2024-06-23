@@ -1,5 +1,5 @@
 # Join permissions (Group)
-* Type in the following command below to use default setup permissions or edit your own!
+* When new players join they'll join into the members permissions.*
 * **/team join mcs_member**
 * **/team join mcs_vip**
 * **/team join mcs_builder**
