@@ -14,30 +14,28 @@
 * **/trigger kill_floor_entity set (ticks)** - Kills All floor entities at tick amount time. Example, 5 ticks will be 5 mins.
 
 ### Admin, Warp Commands:
-* **/trigger warps** - Displays a list of warps.
-* **/trigger warp** - Teleports player to a warp example: **/trigger warp set [id]**
 * **/trigger warp_name** - Renames warp of specified warp [id].
 * **/trigger create_warp** - Saves warps [Id, Name, Dimension, X,Y,Z] & places into database warps.
 * **/trigger del_warp** - Deletes warp from database of warps.
 
-### Admin, Weather Commands:
+### Moderator, Commands:
+* **/trigger spectator** - Changes gamemode into Spectator mode.
+* **/trigger god** - Grants player resistance X. Once triggered again to disable.
+* **/trigger warps** - Displays a list of warps.
+* **/trigger warp** - Teleports player to a warp example: **/trigger warp set [id]**
 * **/trigger day** - Sets time to day.
 * **/trigger afternoon** - Sets time to afternoon.
 * **/trigger night** - Sets time to night.
 * **/trigger clear** - Clears weather of rain / lightning.
 
-### Moderator, Commands:
-* **/trigger spectator** - Changes gamemode into Spectator mode.
-* **/trigger god** - Grants player resistance X. Once triggered again to disable.
-
 ## VIP, Commands:
 * **/trigger gravestone** - Teleports player to [Dimension, X,Y,Z] gravestone where player died.
-* **/trigger creative** - Changes gamemode into Creative mode. (With limited creative.)
+* **/trigger creative** - Changes gamemode into Creative mode. With (limited creative) player must have a **EMPTY Inventory** to toggle this command.
 * **/trigger survival** - Changes gamemode into survival.
 
 ## Member, Teleportation:
 * **/trigger tpa** - requests all users a teleportation in chat.
-* **/trigger tpaccept** - teleports requested player to player.
+* **/trigger tpaccept** - toggles when player in chat is requesting a teleportation!
 
 ### Member [Sethomes]
 * **/trigger sethome_1** - Sets players first, home.
