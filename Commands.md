@@ -11,7 +11,7 @@
 * **/trigger setspawn** - Summons a invisible armorstand to allow players to teleport to spawn.
 
 ### Admin, Permissions:
-* **/trigger kill_floor_entity set (ticks)** - Kills All floor entities at tick amount time.
+* **/trigger kill_floor_entity set (ticks)** - Kills All floor entities at tick amount time. Example, 5 ticks will be 5 mins.
 * **/trigger edit_rules set 1-10** - Hold a renamed item in your hand to update the rules. With according Number.
 
 ### Admin, Warp Commands:
