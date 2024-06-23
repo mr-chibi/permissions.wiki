@@ -36,7 +36,7 @@
 * **/trigger survival** - Changes gamemode into survival.
 
 ## Member, Teleportation:
-* **/trigger tparequest** - requests all users a teleportation in chat.
+* **/trigger tpa** - requests all users a teleportation in chat.
 * **/trigger tpaccept** - teleports requested player to player.
 
 ### Member [Sethomes]
