@@ -12,7 +12,6 @@
 
 ### Admin, Permissions:
 * **/trigger kill_floor_entity set (ticks)** - Kills All floor entities at tick amount time. Example, 5 ticks will be 5 mins.
-* **/trigger edit_rules set 1-10** - Hold a renamed item in your hand to update the rules. With according Number.
 
 ### Admin, Warp Commands:
 * **/trigger warps** - Displays a list of warps.
@@ -57,5 +56,4 @@
 
 ## Member [Spawn/Rules/Sit] Commands:
 * **/trigger sit** - Allows the player to sit on [Floor, Slab, or stair].
-* **/trigger rules** - Displays Server rules.
 * **/trigger spawn** - Teleports player to spawn.
